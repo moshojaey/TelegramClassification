@@ -1,0 +1,14 @@
+# Data + datasets
+Data/
+
+# Reports folders
+Report/
+Reports/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.idea/
+.vscode/
