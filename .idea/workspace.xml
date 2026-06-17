@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f3242167-c562-489e-8564-253b458bf8cb" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;moshojaey&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/moshojaey/TelegramClassification.git&quot;,
+    &quot;accountId&quot;: &quot;37ec4164-ae04-4174-88c0-fec8f528b890&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3B29G15YDSk5n9xS8uLov8h5oEJ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.7_ByteSizeReporter.executor": "Run",
+    "Python.pg.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.codeium.enabled": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/PacketClassificationProject",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python.pg">
+    <configuration name="1_checksum_leakage_experiment" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PacketClassificationProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/4_MLBasedApproachonChecksum" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/4_MLBasedApproachonChecksum/1_checksum_leakage_experiment.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="3_CNN_Separated_TCPUDP" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PacketClassificationProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/5_TCP_UDP_Seperation" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/5_TCP_UDP_Seperation/3_CNN_Separated_TCPUDP.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="6_ReducingLengthScenario20to1_Fixed" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PacketClassificationProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/3_ITC&amp;Lotfollahi" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/3_ITC&amp;Lotfollahi/6_ReducingLengthScenario20to1_Fixed.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="7_ByteSizeReporter" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PacketClassificationProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.10 (tf_gpu)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/3_ITC&amp;Lotfollahi" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/3_ITC&amp;Lotfollahi/7_ByteSizeReporter.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PacketClassificationProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pg" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PacketClassificationProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/pg.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.pg" />
+        <item itemvalue="Python.7_ByteSizeReporter" />
+        <item itemvalue="Python.6_ReducingLengthScenario20to1_Fixed" />
+        <item itemvalue="Python.1_checksum_leakage_experiment" />
+        <item itemvalue="Python.3_CNN_Separated_TCPUDP" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f3242167-c562-489e-8564-253b458bf8cb" name="Changes" comment="" />
+      <created>1773676198604</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773676198604</updated>
+      <workItem from="1773676199800" duration="2201000" />
+      <workItem from="1773762884416" duration="804000" />
+      <workItem from="1774457701335" duration="6022000" />
+      <workItem from="1774516651908" duration="4210000" />
+      <workItem from="1774612164431" duration="2892000" />
+      <workItem from="1774725768410" duration="1485000" />
+      <workItem from="1774740303901" duration="251000" />
+      <workItem from="1774741257924" duration="2064000" />
+      <workItem from="1774805463943" duration="39000" />
+      <workItem from="1775149483187" duration="1799000" />
+      <workItem from="1775221322662" duration="6239000" />
+      <workItem from="1775348290249" duration="620000" />
+      <workItem from="1775824706810" duration="1181000" />
+      <workItem from="1775924187270" duration="629000" />
+      <workItem from="1776781381114" duration="11296000" />
+      <workItem from="1776860471720" duration="6112000" />
+      <workItem from="1776869456479" duration="596000" />
+      <workItem from="1776942471146" duration="722000" />
+      <workItem from="1777069347965" duration="2534000" />
+      <workItem from="1777285727624" duration="76000" />
+      <workItem from="1777285811280" duration="1988000" />
+      <workItem from="1777327939659" duration="54000" />
+      <workItem from="1777368615204" duration="1051000" />
+      <workItem from="1777729609337" duration="598000" />
+      <workItem from="1777889882448" duration="4307000" />
+      <workItem from="1778325873609" duration="3340000" />
+      <workItem from="1778674534932" duration="1280000" />
+      <workItem from="1778765628031" duration="7464000" />
+      <workItem from="1778849532879" duration="4258000" />
+      <workItem from="1778946938527" duration="1817000" />
+      <workItem from="1779116659114" duration="1968000" />
+      <workItem from="1779913891844" duration="6378000" />
+      <workItem from="1780144893885" duration="3400000" />
+      <workItem from="1780572287799" duration="874000" />
+      <workItem from="1780575480584" duration="49000" />
+      <workItem from="1780575536522" duration="107000" />
+      <workItem from="1780575650739" duration="251000" />
+      <workItem from="1780575909463" duration="95000" />
+      <workItem from="1780576407702" duration="66000" />
+      <workItem from="1780576912926" duration="796000" />
+      <workItem from="1780587501683" duration="237000" />
+      <workItem from="1780587747628" duration="393000" />
+      <workItem from="1780588185853" duration="550000" />
+      <workItem from="1780590440362" duration="156000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$4_BinaryTelegramSubsampler.coverage" NAME="4_BinaryTelegramSubsampler Coverage Results" MODIFIED="1774728144163" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1_Preprocessing/1_FileGathering" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$Copilot.coverage" NAME="Copilot Coverage Results" MODIFIED="1779118012914" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PG/Temp_convex tamrin/q2" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$PG2.coverage" NAME="PG2 Coverage Results" MODIFIED="1777368638443" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PG" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$3_CNNVariations.coverage" NAME="3_CNNVariations Coverage Results" MODIFIED="1778326103346" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/3_ITC&amp;Lotfollahi" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$1_BaseAlgorithm.coverage" NAME="1_BaseAlgorithm Coverage Results" MODIFIED="1776802123602" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_ISCX&amp;Lotfollahi" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$4_SAEVariations.coverage" NAME="4_SAEVariations Coverage Results" MODIFIED="1777896777005" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/3_ITC&amp;Lotfollahi" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$6_ReducingLengthScenario20to1_Fixed.coverage" NAME="6_ReducingLengthScenario20to1_Fixed Coverage Results" MODIFIED="1780146799043" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/3_ITC&amp;Lotfollahi" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$InternetChecker.coverage" NAME="InternetChecker Coverage Results" MODIFIED="1774612186539" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$Claude.coverage" NAME="Claude Coverage Results" MODIFIED="1779117932973" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PG/Temp_convex tamrin/q2" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$6_ISCXPropertiesReport.coverage" NAME="6_ISCXPropertiesReport Coverage Results" MODIFIED="1774741916870" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1_PreprocessingAndRepresentation" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$Grok.coverage" NAME="Grok Coverage Results" MODIFIED="1779117991327" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PG/Temp_convex tamrin/q2" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$PG.coverage" NAME="PG Coverage Results" MODIFIED="1777069895034" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PG" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$2_1_BaseAlgorithmSAE.coverage" NAME="2_1_BaseAlgorithmSAE Coverage Results" MODIFIED="1776803901731" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_ISCX&amp;Lotfollahi" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$2_CNNVariation.coverage" NAME="2_CNNVariation Coverage Results" MODIFIED="1778850758287" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/5_TCP_UDP_Seperation" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$5_NormalSubsamplerChecker.coverage" NAME="5_NormalSubsamplerChecker Coverage Results" MODIFIED="1774740540002" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1_Preprocessing" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$7_ByteSizeReporter.coverage" NAME="7_ByteSizeReporter Coverage Results" MODIFIED="1780576420922" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/3_ITC&amp;Lotfollahi" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$7_ISCXPreprocessor.coverage" NAME="7_ISCXPreprocessor Coverage Results" MODIFIED="1775222706992" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1_PreprocessingAndRepresentation" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$1_checksum_leakage_experiment.coverage" NAME="1_checksum_leakage_experiment Coverage Results" MODIFIED="1779916758234" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/4_MLBasedApproachonChecksum" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$3_CNN_Separated_TCPUDP.coverage" NAME="3_CNN_Separated_TCPUDP Coverage Results" MODIFIED="1779916120717" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/5_TCP_UDP_Seperation" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$1_BaseAlgorithmCNN.coverage" NAME="1_BaseAlgorithmCNN Coverage Results" MODIFIED="1776861714424" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/3_ITC&amp;Lotfollahi" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$main.coverage" NAME="main Coverage Results" MODIFIED="1773676640715" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$5_TCPUDPReport.coverage" NAME="5_TCPUDPReport Coverage Results" MODIFIED="1778328590343" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/3_ITC&amp;Lotfollahi" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$8_ITCTelegramBinaryLotfollahiPreprocess.coverage" NAME="8_ITCTelegramBinaryLotfollahiPreprocess Coverage Results" MODIFIED="1776809202860" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1_PreprocessingAndRepresentation" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$1_Preprocessor.coverage" NAME="1_Preprocessor Coverage Results" MODIFIED="1778807434937" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/5_TCP_UDP_Seperation" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$2.coverage" NAME="2 Coverage Results" MODIFIED="1778947713895" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PG/Temp_convex tamrin" />
+    <SUITE FILE_PATH="coverage/PacketClassificationProject$Gemini.coverage" NAME="Gemini Coverage Results" MODIFIED="1779117911991" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PG/Temp_convex tamrin/q2" />
+  </component>
+</project>
