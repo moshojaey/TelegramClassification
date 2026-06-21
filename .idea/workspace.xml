@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f3242167-c562-489e-8564-253b458bf8cb" name="Changes" comment="" />
+    <list default="true" id="f3242167-c562-489e-8564-253b458bf8cb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -44,6 +46,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.1_Preprocessor.executor": "Run",
+    "Python.2_train_cla_bert.executor": "Run",
     "Python.7_ByteSizeReporter.executor": "Run",
     "Python.pg.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -63,8 +67,8 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.pg">
-    <configuration name="1_checksum_leakage_experiment" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.2_train_cla_bert">
+    <configuration name="1_Preprocessor" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PacketClassificationProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -73,14 +77,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/4_MLBasedApproachonChecksum" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/6_CLA_BERT" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/4_MLBasedApproachonChecksum/1_checksum_leakage_experiment.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/6_CLA_BERT/1_Preprocessor.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -89,7 +92,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="3_CNN_Separated_TCPUDP" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="2_train_cla_bert" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PacketClassificationProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -98,14 +101,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/5_TCP_UDP_Seperation" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/6_CLA_BERT" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/5_TCP_UDP_Seperation/3_CNN_Separated_TCPUDP.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/6_CLA_BERT/2_train_cla_bert.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -216,11 +218,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.2_train_cla_bert" />
+        <item itemvalue="Python.1_Preprocessor" />
         <item itemvalue="Python.pg" />
         <item itemvalue="Python.7_ByteSizeReporter" />
         <item itemvalue="Python.6_ReducingLengthScenario20to1_Fixed" />
-        <item itemvalue="Python.1_checksum_leakage_experiment" />
-        <item itemvalue="Python.3_CNN_Separated_TCPUDP" />
       </list>
     </recent_temporary>
   </component>
