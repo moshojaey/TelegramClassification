@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f3242167-c562-489e-8564-253b458bf8cb" name="Changes" comment="">
+    <list default="true" id="f3242167-c562-489e-8564-253b458bf8cb" name="Changes" comment="There's a chnage to CLA-Bert Implementation to make it train faster with lower ram too and Some new ideas about using RL methodology(Some exploration)">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -43,38 +43,40 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.1_Preprocessor.executor&quot;: &quot;Run&quot;,
-    &quot;Python.2_train_cla_bert.executor&quot;: &quot;Run&quot;,
-    &quot;Python.3_train_cla_bert_Reduced.executor&quot;: &quot;Run&quot;,
-    &quot;Python.7_ByteSizeReporter.executor&quot;: &quot;Run&quot;,
-    &quot;Python.DataGenerator - Copy.executor&quot;: &quot;Run&quot;,
-    &quot;Python.DataGenerator.executor&quot;: &quot;Run&quot;,
-    &quot;Python.anp_solution.executor&quot;: &quot;Run&quot;,
-    &quot;Python.behind_in_wrath_scene.executor&quot;: &quot;Run&quot;,
-    &quot;Python.pg.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.codeium.enabled&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/PacketClassificationProject&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.1_FeatureMask.executor": "Run",
+    "Python.1_Preprocessor.executor": "Run",
+    "Python.2_TrainAndTestWithMaskedFeatures.executor": "Run",
+    "Python.2_train_cla_bert.executor": "Run",
+    "Python.3_train_cla_bert_Reduced.executor": "Run",
+    "Python.7_ByteSizeReporter.executor": "Run",
+    "Python.DataGenerator - Copy.executor": "Run",
+    "Python.DataGenerator.executor": "Run",
+    "Python.anp_solution.executor": "Run",
+    "Python.behind_in_wrath_scene.executor": "Run",
+    "Python.pg.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.codeium.enabled": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/PacketClassificationProject",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
-  <component name="RunManager" selected="Python.DataGenerator - Copy">
-    <configuration name="2_train_cla_bert" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+}]]></component>
+  <component name="RunManager" selected="Python.2_TrainAndTestWithMaskedFeatures">
+    <configuration name="1_FeatureMask" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PacketClassificationProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -83,13 +85,37 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/6_CLA_BERT" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/8_First20Test" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/6_CLA_BERT/2_train_cla_bert.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/8_First20Test/1_FeatureMask.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="2_TrainAndTestWithMaskedFeatures" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PacketClassificationProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/8_First20Test" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/8_First20Test/2_TrainAndTestWithMaskedFeatures.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -170,30 +196,6 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="anp_solution" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PacketClassificationProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../DARS/Arshad/TA/MCDM/HW3" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../DARS/Arshad/TA/MCDM/HW3/anp_solution.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="PacketClassificationProject" />
       <option name="ENV_FILES" value="" />
@@ -221,11 +223,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.2_TrainAndTestWithMaskedFeatures" />
+        <item itemvalue="Python.1_FeatureMask" />
         <item itemvalue="Python.DataGenerator - Copy" />
         <item itemvalue="Python.DataGenerator" />
         <item itemvalue="Python.3_train_cla_bert_Reduced" />
-        <item itemvalue="Python.anp_solution" />
-        <item itemvalue="Python.2_train_cla_bert" />
       </list>
     </recent_temporary>
   </component>
@@ -289,10 +291,23 @@
       <workItem from="1780588185853" duration="550000" />
       <workItem from="1780590440362" duration="156000" />
     </task>
+    <task id="LOCAL-00001" summary="There's a chnage to CLA-Bert Implementation to make it train faster with lower ram too and Some new ideas about using RL methodology(Some exploration)">
+      <option name="closed" value="true" />
+      <created>1787401180358</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1787401180358</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="There's a chnage to CLA-Bert Implementation to make it train faster with lower ram too and Some new ideas about using RL methodology(Some exploration)" />
+    <option name="LAST_COMMIT_MESSAGE" value="There's a chnage to CLA-Bert Implementation to make it train faster with lower ram too and Some new ideas about using RL methodology(Some exploration)" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PacketClassificationProject$4_BinaryTelegramSubsampler.coverage" NAME="4_BinaryTelegramSubsampler Coverage Results" MODIFIED="1774728144163" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1_Preprocessing/1_FileGathering" />
