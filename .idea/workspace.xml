@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f3242167-c562-489e-8564-253b458bf8cb" name="Changes" comment="New Pipeline for extracting info that where in header is more improtant and the model is extracting the knowledge">
+    <list default="true" id="f3242167-c562-489e-8564-253b458bf8cb" name="Changes" comment="Generalization on Trainining">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -48,6 +48,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.1_FeatureMask.executor": "Run",
     "Python.1_Preprocessor.executor": "Run",
+    "Python.1_RESNET1D.executor": "Run",
     "Python.2_TrainAndTestWithMaskedFeatures.executor": "Run",
     "Python.2_train_cla_bert.executor": "Run",
     "Python.3_MoreGeneralizedTraining.executor": "Run",
@@ -76,7 +77,7 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.3_MoreGeneralizedTraining">
+  <component name="RunManager" selected="Python.1_RESNET1D">
     <configuration name="1_FeatureMask" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PacketClassificationProject" />
       <option name="ENV_FILES" value="" />
@@ -93,6 +94,30 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/8_First20Test/1_FeatureMask.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="1_RESNET1D" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PacketClassificationProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/9_ReplacementForCNN" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/9_ReplacementForCNN/1_RESNET1D.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -173,30 +198,6 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="DataGenerator" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PacketClassificationProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../DARS/Arshad/TA/Convex optimization/HW4" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../DARS/Arshad/TA/Convex optimization/HW4/DataGenerator.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="PacketClassificationProject" />
       <option name="ENV_FILES" value="" />
@@ -224,11 +225,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.1_RESNET1D" />
         <item itemvalue="Python.3_MoreGeneralizedTraining" />
         <item itemvalue="Python.2_TrainAndTestWithMaskedFeatures" />
         <item itemvalue="Python.1_FeatureMask" />
         <item itemvalue="Python.DataGenerator - Copy" />
-        <item itemvalue="Python.DataGenerator" />
       </list>
     </recent_temporary>
   </component>
@@ -316,7 +317,15 @@
       <option name="project" value="LOCAL" />
       <updated>1787403495227</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Generalization on Trainining">
+      <option name="closed" value="true" />
+      <created>1787405369046</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1787405369046</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -325,7 +334,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="There's a chnage to CLA-Bert Implementation to make it train faster with lower ram too and Some new ideas about using RL methodology(Some exploration)" />
     <MESSAGE value="New Pipeline for extracting info that where in header is more improtant and the model is extracting the knowledge" />
-    <option name="LAST_COMMIT_MESSAGE" value="New Pipeline for extracting info that where in header is more improtant and the model is extracting the knowledge" />
+    <MESSAGE value="Generalization on Trainining" />
+    <option name="LAST_COMMIT_MESSAGE" value="Generalization on Trainining" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PacketClassificationProject$4_BinaryTelegramSubsampler.coverage" NAME="4_BinaryTelegramSubsampler Coverage Results" MODIFIED="1774728144163" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1_Preprocessing/1_FileGathering" />
